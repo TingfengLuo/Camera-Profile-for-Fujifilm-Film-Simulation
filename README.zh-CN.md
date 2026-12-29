@@ -149,13 +149,27 @@ git clone https://github.com/TingfengLuo/Camera-Profile-for-Fujifilm-Film-Simula
 
 ## 支持的型号
 
-仓库目前提供 **1,464 个 `.dcp` 文件**，涵盖 Camera Raw 18.4 及之前版本支持的型号。部分文件名采用设备内部的型号标识，因此可能与 Adobe 列表中的名称不完全一致。
+本仓库提供 **1,505 个 `.dcp` 配置文件**，覆盖 **1,090 个不同的设备型号标识**。同一型号标识下的多个摄像头模组和配置文件版本只计一次。不同地区的型号标识分别计数。
 
-先展开对应品牌，再按 **Ctrl+F**（Windows）或 **Command+F**（macOS）搜索型号。列表保留了不同地区的型号名称及不同摄像头模组的标注。
+下方列表保留了不同地区的型号名称，并单独列出各摄像头模组。部分文件名使用设备内部的型号标识。展开对应品牌后，按 **Ctrl+F**（Windows）或 **Command+F**（macOS）搜索型号。
 
 <details>
-<summary><strong>Apple</strong> &middot; 113 条</summary>
+<summary><strong>Apple</strong> &middot; 127 条</summary>
 
+- iPhone19,2 back camera
+- iPhone19,2 back telephoto camera
+- iPhone19,2 back ultra wide camera
+- iPhone19,2 front ultra wide camera
+- iPhone19,3 back camera
+- iPhone19,3 back telephoto camera
+- iPhone19,3 back ultra wide camera
+- iPhone19,3 front ultra wide camera
+- iPhone19,4 back camera
+- iPhone19,4 back ultra wide camera
+- iPhone19,7 back camera
+- iPhone19,7 back telephoto camera
+- iPhone19,7 back ultra wide camera
+- iPhone19,7 front ultra wide camera
 - iPhone 17e Front Camera
 - iPhone 17e Rear Camera
 - iPhone 17 Front Camera
@@ -273,7 +287,7 @@ git clone https://github.com/TingfengLuo/Camera-Profile-for-Fujifilm-Film-Simula
 </details>
 
 <details>
-<summary><strong>Canon</strong> &middot; 133 条</summary>
+<summary><strong>Canon</strong> &middot; 134 条</summary>
 
 - EOS-1D
 - EOS-1D C
@@ -360,6 +374,7 @@ git clone https://github.com/TingfengLuo/Camera-Profile-for-Fujifilm-Film-Simula
 - EOS Ra
 - EOS RP
 - EOS R8
+- EOS R8 Mark II
 - EOS R50
 - EOS R50 V
 - EOS R100
@@ -601,7 +616,7 @@ git clone https://github.com/TingfengLuo/Camera-Profile-for-Fujifilm-Film-Simula
 </details>
 
 <details>
-<summary><strong>Google</strong> &middot; 88 条</summary>
+<summary><strong>Google</strong> &middot; 104 条</summary>
 
 - Pixel
 - Pixel XL
@@ -687,6 +702,22 @@ git clone https://github.com/TingfengLuo/Camera-Profile-for-Fujifilm-Film-Simula
 - Pixel 10 Pro Fold Telephoto Camera
 - Pixel 10 Pro Fold Ultrawide Camera
 - Pixel 10 Pro Fold Wide Camera
+- Pixel 11 Front Camera
+- Pixel 11 Telephoto Camera
+- Pixel 11 Ultrawide Camera
+- Pixel 11 Wide Camera
+- Pixel 11 Pro Front Camera
+- Pixel 11 Pro Telephoto Camera
+- Pixel 11 Pro Ultrawide Camera
+- Pixel 11 Pro Wide Camera
+- Pixel 11 Pro XL Front Camera
+- Pixel 11 Pro XL Telephoto Camera
+- Pixel 11 Pro XL Ultrawide Camera
+- Pixel 11 Pro XL Wide Camera
+- Pixel 11 Pro Fold Front Camera
+- Pixel 11 Pro Fold Telephoto Camera
+- Pixel 11 Pro Fold Ultrawide Camera
+- Pixel 11 Pro Fold Wide Camera
 - Pixel Fold Inner Camera
 - Pixel Fold Telephoto Camera
 - Pixel Fold Ultrawide Camera
@@ -695,7 +726,7 @@ git clone https://github.com/TingfengLuo/Camera-Profile-for-Fujifilm-Film-Simula
 </details>
 
 <details>
-<summary><strong>GoPro</strong> &middot; 11 条</summary>
+<summary><strong>GoPro</strong> &middot; 10 条</summary>
 
 - FUSION
 - HERO5 Black
@@ -706,8 +737,7 @@ git clone https://github.com/TingfengLuo/Camera-Profile-for-Fujifilm-Film-Simula
 - HERO13 Black
 - MISSION 1
 - MISSION 1 PRO
-- GoPro MISSION 1
-- GoPro MISSION 1 PRO
+- MISSION 1 PRO ILS
 
 </details>
 
@@ -962,7 +992,7 @@ git clone https://github.com/TingfengLuo/Camera-Profile-for-Fujifilm-Film-Simula
 </details>
 
 <details>
-<summary><strong>Nikon</strong> &middot; 101 条</summary>
+<summary><strong>Nikon</strong> &middot; 102 条</summary>
 
 - 1 J1
 - 1 J2
@@ -1052,6 +1082,7 @@ git clone https://github.com/TingfengLuo/Camera-Profile-for-Fujifilm-Film-Simula
 - Z 50 II
 - Z 5
 - Z 5 2
+- Z 5 2C
 - Z 6
 - Z 6 II
 - Z 6 III
@@ -1155,7 +1186,7 @@ git clone https://github.com/TingfengLuo/Camera-Profile-for-Fujifilm-Film-Simula
 </details>
 
 <details>
-<summary><strong>OM Digital Solutions</strong> &middot; 7 条</summary>
+<summary><strong>OM Digital Solutions</strong> &middot; 8 条</summary>
 
 - OM System OM-1
 - OM System OM-5
@@ -1164,6 +1195,7 @@ git clone https://github.com/TingfengLuo/Camera-Profile-for-Fujifilm-Film-Simula
 - OM System OM-3
 - OM-5 Mark II
 - OM-3 Astro
+- PEN
 
 </details>
 
@@ -1591,7 +1623,7 @@ git clone https://github.com/TingfengLuo/Camera-Profile-for-Fujifilm-Film-Simula
 </details>
 
 <details>
-<summary><strong>Sigma</strong> &middot; 9 条</summary>
+<summary><strong>Sigma</strong> &middot; 10 条</summary>
 
 - BF
 - DP1
@@ -1599,6 +1631,7 @@ git clone https://github.com/TingfengLuo/Camera-Profile-for-Fujifilm-Film-Simula
 - DP2
 - fp
 - fp L
+- FP2
 - SD9
 - SD10
 - SD14

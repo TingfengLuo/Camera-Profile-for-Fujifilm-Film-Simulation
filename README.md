@@ -150,13 +150,27 @@ Close and reopen your Adobe editing applications, then open a supported RAW phot
 
 ## Supported models
 
-The repository currently contains **1,464 `.dcp` files**, covering Camera Raw through version 18.4; filenames may use internal camera identifiers rather than Adobe's display names.
+The pack includes **1,505 `.dcp` profiles** covering **1,090 distinct model identifiers**. This count groups camera modules and profile variants under the same device identifier. Regional identifiers count separately.
 
-Expand your camera's brand, then use **Ctrl+F** on Windows or **Command+F** on macOS to search within the page. Regional names and camera modules are retained.
+The list below includes regional names and individual camera modules. Some filenames use internal model identifiers. Expand your brand and search with **Ctrl+F** on Windows or **Command+F** on macOS.
 
 <details>
-<summary><strong>Apple</strong> &middot; 113 entries</summary>
+<summary><strong>Apple</strong> &middot; 127 entries</summary>
 
+- iPhone19,2 back camera
+- iPhone19,2 back telephoto camera
+- iPhone19,2 back ultra wide camera
+- iPhone19,2 front ultra wide camera
+- iPhone19,3 back camera
+- iPhone19,3 back telephoto camera
+- iPhone19,3 back ultra wide camera
+- iPhone19,3 front ultra wide camera
+- iPhone19,4 back camera
+- iPhone19,4 back ultra wide camera
+- iPhone19,7 back camera
+- iPhone19,7 back telephoto camera
+- iPhone19,7 back ultra wide camera
+- iPhone19,7 front ultra wide camera
 - iPhone 17e Front Camera
 - iPhone 17e Rear Camera
 - iPhone 17 Front Camera
@@ -274,7 +288,7 @@ Expand your camera's brand, then use **Ctrl+F** on Windows or **Command+F** on m
 </details>
 
 <details>
-<summary><strong>Canon</strong> &middot; 133 entries</summary>
+<summary><strong>Canon</strong> &middot; 134 entries</summary>
 
 - EOS-1D
 - EOS-1D C
@@ -361,6 +375,7 @@ Expand your camera's brand, then use **Ctrl+F** on Windows or **Command+F** on m
 - EOS Ra
 - EOS RP
 - EOS R8
+- EOS R8 Mark II
 - EOS R50
 - EOS R50 V
 - EOS R100
@@ -602,7 +617,7 @@ Expand your camera's brand, then use **Ctrl+F** on Windows or **Command+F** on m
 </details>
 
 <details>
-<summary><strong>Google</strong> &middot; 88 entries</summary>
+<summary><strong>Google</strong> &middot; 104 entries</summary>
 
 - Pixel
 - Pixel XL
@@ -688,6 +703,22 @@ Expand your camera's brand, then use **Ctrl+F** on Windows or **Command+F** on m
 - Pixel 10 Pro Fold Telephoto Camera
 - Pixel 10 Pro Fold Ultrawide Camera
 - Pixel 10 Pro Fold Wide Camera
+- Pixel 11 Front Camera
+- Pixel 11 Telephoto Camera
+- Pixel 11 Ultrawide Camera
+- Pixel 11 Wide Camera
+- Pixel 11 Pro Front Camera
+- Pixel 11 Pro Telephoto Camera
+- Pixel 11 Pro Ultrawide Camera
+- Pixel 11 Pro Wide Camera
+- Pixel 11 Pro XL Front Camera
+- Pixel 11 Pro XL Telephoto Camera
+- Pixel 11 Pro XL Ultrawide Camera
+- Pixel 11 Pro XL Wide Camera
+- Pixel 11 Pro Fold Front Camera
+- Pixel 11 Pro Fold Telephoto Camera
+- Pixel 11 Pro Fold Ultrawide Camera
+- Pixel 11 Pro Fold Wide Camera
 - Pixel Fold Inner Camera
 - Pixel Fold Telephoto Camera
 - Pixel Fold Ultrawide Camera
@@ -696,7 +727,7 @@ Expand your camera's brand, then use **Ctrl+F** on Windows or **Command+F** on m
 </details>
 
 <details>
-<summary><strong>GoPro</strong> &middot; 11 entries</summary>
+<summary><strong>GoPro</strong> &middot; 10 entries</summary>
 
 - FUSION
 - HERO5 Black
@@ -707,8 +738,7 @@ Expand your camera's brand, then use **Ctrl+F** on Windows or **Command+F** on m
 - HERO13 Black
 - MISSION 1
 - MISSION 1 PRO
-- GoPro MISSION 1
-- GoPro MISSION 1 PRO
+- MISSION 1 PRO ILS
 
 </details>
 
@@ -963,7 +993,7 @@ Expand your camera's brand, then use **Ctrl+F** on Windows or **Command+F** on m
 </details>
 
 <details>
-<summary><strong>Nikon</strong> &middot; 101 entries</summary>
+<summary><strong>Nikon</strong> &middot; 102 entries</summary>
 
 - 1 J1
 - 1 J2
@@ -1053,6 +1083,7 @@ Expand your camera's brand, then use **Ctrl+F** on Windows or **Command+F** on m
 - Z 50 II
 - Z 5
 - Z 5 2
+- Z 5 2C
 - Z 6
 - Z 6 II
 - Z 6 III
@@ -1156,7 +1187,7 @@ Expand your camera's brand, then use **Ctrl+F** on Windows or **Command+F** on m
 </details>
 
 <details>
-<summary><strong>OM Digital Solutions</strong> &middot; 7 entries</summary>
+<summary><strong>OM Digital Solutions</strong> &middot; 8 entries</summary>
 
 - OM System OM-1
 - OM System OM-5
@@ -1165,6 +1196,7 @@ Expand your camera's brand, then use **Ctrl+F** on Windows or **Command+F** on m
 - OM System OM-3
 - OM-5 Mark II
 - OM-3 Astro
+- PEN
 
 </details>
 
@@ -1592,7 +1624,7 @@ Expand your camera's brand, then use **Ctrl+F** on Windows or **Command+F** on m
 </details>
 
 <details>
-<summary><strong>Sigma</strong> &middot; 9 entries</summary>
+<summary><strong>Sigma</strong> &middot; 10 entries</summary>
 
 - BF
 - DP1
@@ -1600,6 +1632,7 @@ Expand your camera's brand, then use **Ctrl+F** on Windows or **Command+F** on m
 - DP2
 - fp
 - fp L
+- FP2
 - SD9
 - SD10
 - SD14
